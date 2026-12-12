@@ -4,6 +4,8 @@ A proposed first build for a small, clean, one-knob electric guitar practice amp
 
 Estimated parts budget is Rp80,000–165,000 before shipping with an existing 5 V USB charger.
 
+[![First-build layout showing the guitar input, both amp boards, USB switch, and open-air speaker](visuals/overview.svg)](visuals/overview.svg)
+
 ## Project files
 
 - [Bill of materials](bom/README.md) with IDR estimates and Shopee Indonesia links
