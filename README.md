@@ -8,6 +8,8 @@ Estimated parts budget is Rp80,000–165,000 before shipping with an existing 5 
 
 - [Bill of materials](bom/README.md) with IDR estimates and Shopee Indonesia links
 - [Visual overview](visuals/README.md) with the first-build layout
+- [First-build wiring](schematic/README.md) with component values and pin connections
+- [LTspice simulation](schematic/ltspice/README.md) with an editable schematic and reference measurements
 
 ## Signal flow
 
@@ -16,9 +18,3 @@ Guitar → DIY high-impedance preamp → volume knob → PAM8403 power amp → o
 ```
 
 The MCP6002 preamp targets a 1 MΩ input impedance for passive pickups. The knob on the PAM8403 module is the only volume control.
-
-## First build
-
-1. Assemble the preamp on perfboard and connect the input jack, PAM8403 module, and speaker.
-2. Mount the boards on scrap wood or plastic for the first test. Leave the speaker in open air.
-3. Power the amp from a 5 V USB charger. Start with the volume low and listen for a clean sound at bedroom levels.
