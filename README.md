@@ -2,8 +2,11 @@
 
 A proposed first build for a small, clean, one-knob electric guitar practice amp for bedroom use. It takes a signal from passive pickups and drives one speaker from a 5 V USB supply.
 
+Estimated parts budget is Rp80,000–165,000 before shipping with an existing 5 V USB charger.
+
 ## Project files
 
+- [Bill of materials](bom/README.md) with IDR estimates and Shopee Indonesia links
 - [Visual overview](visuals/README.md) with the first-build layout
 
 ## Signal flow
@@ -13,20 +16,6 @@ Guitar → DIY high-impedance preamp → volume knob → PAM8403 power amp → o
 ```
 
 The MCP6002 preamp targets a 1 MΩ input impedance for passive pickups. The knob on the PAM8403 module is the only volume control.
-
-## Bill of materials
-
-| Part | Quantity | Estimated price (IDR) |
-| --- | ---: | ---: |
-| 6.35 mm mono input jack | 1 | Rp10,000–20,000 |
-| MCP6002 preamp parts, including resistors and capacitors for a 1 MΩ input | 1 set | Rp15,000–30,000 |
-| PAM8403 module with a built-in volume knob | 1 | Rp10,000–20,000 |
-| 3–4 inch, 4 Ω, 5 W speaker | 1 | Rp25,000–50,000 |
-| Perfboard, hookup wire, and solder | 1 set | Rp10,000–25,000 |
-| USB power cable and on/off switch | 1 each | Rp10,000–20,000 |
-| **Estimated base total** | | **Rp80,000–165,000** |
-
-The base total is before shipping and assumes you already have a 5 V USB charger. A charger adds Rp25,000–50,000 if needed. An optional enclosure adds Rp20,000–45,000.
 
 ## First build
 
