@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="720" viewBox="0 0 1120 720" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">MCP6002 DIP-8 pinout and preamp wiring guide</title>
+  <desc id="description">Top-view DIP-8 pinout of the MCP6002 dual op amp showing every resistor and capacitor connected to pins 1 through 8, plus power decoupling and PAM8403 hookup notes.</desc>
+
+  <!-- Card frame & header matching overview.svg palette -->
+  <rect x="1" y="1" width="1118" height="718" rx="22" fill="#faf9f4" stroke="#d2d4ca" stroke-width="2"/>
+  <path d="M2 62V23A21 21 0 0 1 23 2h1074a21 21 0 0 1 21 21v39z" fill="#203c36"/>
+  <text x="35" y="39" fill="#fffdf4" font-size="22" font-weight="700">MCP6002 Preamp · DIP-8 Pinout &amp; Wiring</text>
+  <text x="1085" y="38" fill="#e0ece4" font-size="15" text-anchor="end">Top view · notch at top</text>
+
+  <!-- Central DIP-8 IC body -->
+  <g id="dip8">
+    <!-- Left pins (1-4) -->
+    <rect x="444" y="176" width="30" height="22" rx="3" fill="#cfd6ce" stroke="#414d48" stroke-width="2"/>
+    <rect x="444" y="256" width="30" height="22" rx="3" fill="#cfd6ce" stroke="#414d48" stroke-width="2"/>
+    <rect x="444" y="336" width="30" height="22" rx="3" fill="#cfd6ce" stroke="#414d48" stroke-width="2"/>
+    <rect x="444" y="416" width="30" height="22" rx="3" fill="#cfd6ce" stroke="#414d48" stroke-width="2"/>
+    <!-- Right pins (8-5) -->
+    <rect x="646" y="176" width="30" height="22" rx="3" fill="#cfd6ce" stroke="#414d48" stroke-width="2"/>
+    <rect x="646" y="256" width="30" height="22" rx="3" fill="#cfd6ce" stroke="#414d48" stroke-width="2"/>
+    <rect x="646" y="336" width="30" height="22" rx="3" fill="#cfd6ce" stroke="#414d48" stroke-width="2"/>
+    <rect x="646" y="416" width="30" height="22" rx="3" fill="#cfd6ce" stroke="#414d48" stroke-width="2"/>
+
+    <!-- IC body -->
+    <rect x="474" y="138" width="172" height="338" rx="12" fill="#293435" stroke="#161f20" stroke-width="2.5"/>
+    <!-- Top notch -->
+    <path d="M538 138a22 22 0 0 0 44 0z" fill="#faf9f4" stroke="#161f20" stroke-width="2"/>
+    <!-- Pin 1 dot -->
+    <circle cx="496" cy="166" r="6" fill="#e4e1d7"/>
+
+    <!-- IC label -->
+    <text x="560" y="294" text-anchor="middle" fill="#faf5e9" font-size="20" font-weight="700">MCP6002</text>
+    <text x="560" y="317" text-anchor="middle" fill="#b7c6be" font-size="13">DIP-8 (through-hole)</text>
+    <text x="560" y="336" text-anchor="middle" fill="#8ea39a" font-size="12">Half A: Preamp (2×)</text>
+    <text x="560" y="353" text-anchor="middle" fill="#8ea39a" font-size="12">Half B: VREF buffer</text>
+
+    <!-- Pin numbers & internal names -->
+    <g font-size="13" font-weight="700" fill="#faf5e9">
+      <text x="488" y="192">1  OUT A</text>
+      <text x="488" y="272">2  IN A−</text>
+      <text x="488" y="352">3  IN A+</text>
+      <text x="488" y="432">4  GND</text>
+      <text x="632" y="192" text-anchor="end">VDD  8</text>
+      <text x="632" y="272" text-anchor="end">OUT B  7</text>
+      <text x="632" y="352" text-anchor="end">IN B−  6</text>
+      <text x="632" y="432" text-anchor="end">IN B+  5</text>
+    </g>
+  </g>
+
+  <!-- Connector lines (left side) -->
+  <g fill="none" stroke-width="3" stroke-linecap="round">
+    <path d="M444 187H386" stroke="#12766a"/>
+    <path d="M444 267H386" stroke="#12766a"/>
+    <path d="M444 347H386" stroke="#12766a"/>
+    <path d="M444 427H386" stroke="#465c54"/>
+  </g>
+
+  <!-- Connector lines (right side) -->
+  <g fill="none" stroke-width="3" stroke-linecap="round">
+    <path d="M676 187h58" stroke="#a55130"/>
+    <path d="M676 267h58" stroke="#a55130"/>
+    <path d="M676 347h58" stroke="#a55130"/>
+    <path d="M676 427h58" stroke="#a55130"/>
+    <!-- Direct tie jumper between Pin 6 and Pin 7 -->
+    <path d="M704 267v80" stroke="#a55130" stroke-width="4"/>
+    <circle cx="704" cy="267" r="4.5" fill="#a55130"/>
+    <circle cx="704" cy="347" r="4.5" fill="#a55130"/>
+  </g>
+
+  <!-- Left callout cards (Pins 1-4) -->
+  <g>
+    <!-- Pin 1 -->
+    <rect x="34" y="150" width="352" height="68" rx="10" fill="#eef6f4" stroke="#12766a" stroke-width="1.8"/>
+    <text x="50" y="173" fill="#203c36" font-size="14" font-weight="700">Pin 1 · Preamp Output (~2.47 V DC)</text>
+    <text x="50" y="193" fill="#324742" font-size="13">• Through 1 µF (Cout, + to pin 1) → PAM8403 L input</text>
+    <text x="50" y="210" fill="#324742" font-size="13">• 100 kΩ (Rf) feedback resistor → Pin 2</text>
+
+    <!-- Pin 2 -->
+    <rect x="34" y="230" width="352" height="68" rx="10" fill="#eef6f4" stroke="#12766a" stroke-width="1.8"/>
+    <text x="50" y="253" fill="#203c36" font-size="14" font-weight="700">Pin 2 · Gain Feedback (Gain ≈ 2×)</text>
+    <text x="50" y="273" fill="#324742" font-size="13">• 100 kΩ (Rf) → Pin 1</text>
+    <text x="50" y="290" fill="#324742" font-size="13">• 100 kΩ (Rg) → Pin 7 (VREF_BUF)</text>
+
+    <!-- Pin 3 -->
+    <rect x="34" y="310" width="352" height="72" rx="10" fill="#eef6f4" stroke="#12766a" stroke-width="1.8"/>
+    <text x="50" y="333" fill="#203c36" font-size="14" font-weight="700">Pin 3 · Guitar Signal Input (1 MΩ)</text>
+    <text x="50" y="353" fill="#324742" font-size="13">• 10 kΩ (Rprot) ← bias junction (ESD / RF protection)</text>
+    <text x="50" y="370" fill="#324742" font-size="13">• Junction: Jack Tip via 47 nF (Cin) + 1 MΩ (Rbias) to Pin 7</text>
+
+    <!-- Pin 4 -->
+    <rect x="34" y="394" width="352" height="64" rx="10" fill="#f1f2ec" stroke="#5d6962" stroke-width="1.8"/>
+    <text x="50" y="417" fill="#203c36" font-size="14" font-weight="700">Pin 4 · Common Ground (0 V)</text>
+    <text x="50" y="437" fill="#324742" font-size="13">• Tie to USB GND, Jack Sleeve, PAM8403 GND,</text>
+    <text x="50" y="452" fill="#324742" font-size="13">  and bypass caps Cdec (100 nF), Cfilt (100 µF), Cref (47 µF)</text>
+  </g>
+
+  <!-- Right callout cards (Pins 8-5) -->
+  <g>
+    <!-- Pin 8 -->
+    <rect x="734" y="150" width="352" height="72" rx="10" fill="#fbf2ed" stroke="#a55130" stroke-width="1.8"/>
+    <text x="750" y="173" fill="#5e2a16" font-size="14" font-weight="700">Pin 8 · Filtered Preamp Supply (VCC_PRE)</text>
+    <text x="750" y="193" fill="#47332b" font-size="13">• From switched +5 V via 100 Ω (Rfilt)</text>
+    <text x="750" y="210" fill="#47332b" font-size="13">• Bypass to GND: 100 µF (Cfilt) ∥ 100 nF (Cdec, close to IC)</text>
+
+    <!-- Pin 7 -->
+    <rect x="734" y="232" width="352" height="68" rx="10" fill="#fbf2ed" stroke="#a55130" stroke-width="1.8"/>
+    <text x="750" y="255" fill="#5e2a16" font-size="14" font-weight="700">Pin 7 · Buffered 2.5 V Reference (VREF_BUF)</text>
+    <text x="750" y="275" fill="#47332b" font-size="13">• Shorted directly to Pin 6 (unity-gain follower)</text>
+    <text x="750" y="292" fill="#47332b" font-size="13">• Feeds Rbias (1 MΩ) and Rg (100 kΩ) — no cap on pin 7</text>
+
+    <!-- Pin 6 -->
+    <rect x="734" y="312" width="352" height="64" rx="10" fill="#fbf2ed" stroke="#a55130" stroke-width="1.8"/>
+    <text x="750" y="335" fill="#5e2a16" font-size="14" font-weight="700">Pin 6 · Buffer Feedback (IN B−)</text>
+    <text x="750" y="355" fill="#47332b" font-size="13">• Connect directly to Pin 7 with a short jumper wire</text>
+    <text x="750" y="370" fill="#47332b" font-size="13">  to turn Half B into a low-impedance VREF buffer</text>
+
+    <!-- Pin 5 -->
+    <rect x="734" y="390" width="352" height="72" rx="10" fill="#fbf2ed" stroke="#a55130" stroke-width="1.8"/>
+    <text x="750" y="413" fill="#5e2a16" font-size="14" font-weight="700">Pin 5 · Raw 2.5 V Divider Input (VREF)</text>
+    <text x="750" y="433" fill="#47332b" font-size="13">• Midpoint of two 47 kΩ resistors (Pin 8 → Pin 5 → GND)</text>
+    <text x="750" y="450" fill="#47332b" font-size="13">• Bypass Pin 5 to GND with 47 µF (Cref, + lead to Pin 5)</text>
+  </g>
+
+  <!-- Bottom PAM8403 & power rail reminder strip -->
+  <rect x="34" y="514" width="1052" height="170" rx="14" fill="#edf0e7" stroke="#b9c2b6" stroke-width="1.8"/>
+  <text x="56" y="544" fill="#203c36" font-size="16" font-weight="700">PAM8403 Power Amp &amp; Main +5 V Rail Reminders</text>
+
+  <g fill="#324742" font-size="14">
+    <text x="56" y="574">1. <tspan font-weight="700">Bulk decoupling:</tspan> Place 470 µF (Cbulk, 10–16 V, + to +5 V) right across the PAM8403 +5 V and GND pads.</text>
+    <text x="56" y="601">2. <tspan font-weight="700">Unused right channel:</tspan> Tie the PAM8403 right audio input (R) to audio GND; leave R+ and R− speaker pads unconnected.</text>
+    <text x="56" y="628">3. <tspan font-weight="700">Floating speaker load:</tspan> Connect the 4 Ω speaker only across L+ and L−. Never tie either speaker wire to ground.</text>
+    <text x="56" y="655">4. <tspan font-weight="700">Power test check:</tspan> With no guitar plugged in, Pin 8 ≈ 4.95–5.0 V, Pin 7 ≈ 2.47–2.50 V, and Pin 1 ≈ 2.47–2.50 V DC.</text>
+  </g>
+</svg>
