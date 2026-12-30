@@ -2,6 +2,8 @@
 
 [Back to the project](../README.md) · [Layout drawing](../visuals/README.md) · [LTspice simulation](ltspice/README.md)
 
+[![MCP6002 DIP-8 pinout and preamp wiring guide](preamp-pinout.svg)](preamp-pinout.svg)
+
 ## Power and virtual ground
 
 - Run USB +5 V through the switch to the PAM8403 module's 5 V input. Join USB ground, MCP6002 pin 4, the jack sleeve, and module ground at a common ground point.
