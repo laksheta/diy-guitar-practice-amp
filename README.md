@@ -27,4 +27,4 @@ The MCP6002 preamp targets a 1 MΩ input impedance for passive pickups. The knob
 ---
 
 **Created by** kl · [krishnalaksheta@gmail.com](mailto:krishnalaksheta@gmail.com)  
-**Generated with** AI: Codex (OpenAI)
+**Generated with** AI: Codex (OpenAI), Gemini (Google)
